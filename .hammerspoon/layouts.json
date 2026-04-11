@@ -1,0 +1,356 @@
+{
+  "Built-in Retina Display #1" : [
+    {
+      "app" : "com.figma.Desktop",
+      "rect" : {
+        "y" : 0,
+        "w" : 1,
+        "x" : 0,
+        "h" : 1
+      },
+      "screen" : "Built-in Retina Display #1"
+    },
+    {
+      "app" : "com.googlecode.iterm2",
+      "rect" : {
+        "y" : 0,
+        "w" : 1,
+        "x" : 0,
+        "h" : 1
+      },
+      "screen" : "Built-in Retina Display #1"
+    },
+    {
+      "app" : "com.tinyspeck.slackmacgap",
+      "rect" : {
+        "y" : 0,
+        "w" : 1,
+        "x" : 0,
+        "h" : 1
+      },
+      "screen" : "Built-in Retina Display #1"
+    },
+    {
+      "app" : "com.google.Chrome",
+      "rect" : {
+        "y" : 0,
+        "w" : 1,
+        "x" : 0,
+        "h" : 1
+      },
+      "screen" : "Built-in Retina Display #1"
+    },
+    {
+      "app" : "com.google.Chrome",
+      "rect" : {
+        "y" : 0,
+        "w" : 1,
+        "x" : 0,
+        "h" : 1
+      },
+      "screen" : "Built-in Retina Display #1"
+    },
+    {
+      "app" : "com.google.Chrome",
+      "rect" : {
+        "y" : 0,
+        "w" : 1,
+        "x" : 0,
+        "h" : 1
+      },
+      "screen" : "Built-in Retina Display #1"
+    },
+    {
+      "app" : "com.google.Chrome",
+      "rect" : {
+        "y" : 0,
+        "w" : 1,
+        "x" : 0,
+        "h" : 1
+      },
+      "screen" : "Built-in Retina Display #1"
+    },
+    {
+      "app" : "com.google.Chrome",
+      "rect" : {
+        "y" : 0,
+        "w" : 0.5,
+        "x" : 0.5,
+        "h" : 1
+      },
+      "screen" : "Built-in Retina Display #1"
+    },
+    {
+      "app" : "com.apple.dt.Devices",
+      "rect" : {
+        "y" : 0.35659999999999997,
+        "w" : 0.53359999999999996,
+        "x" : 0.44840000000000002,
+        "h" : 0.62019999999999997
+      },
+      "screen" : "Built-in Retina Display #1"
+    },
+    {
+      "app" : "com.linear",
+      "rect" : {
+        "y" : 0,
+        "w" : 1,
+        "x" : 0,
+        "h" : 1
+      },
+      "screen" : "Built-in Retina Display #1"
+    },
+    {
+      "app" : "com.openai.codex",
+      "rect" : {
+        "y" : 0,
+        "w" : 0.99809999999999999,
+        "x" : 0,
+        "h" : 0.99770000000000003
+      },
+      "screen" : "Built-in Retina Display #1"
+    },
+    {
+      "app" : "com.apple.finder",
+      "rect" : {
+        "y" : 0.36670000000000003,
+        "w" : 0.44750000000000001,
+        "x" : 0.5161,
+        "h" : 0.38140000000000002
+      },
+      "screen" : "Built-in Retina Display #1"
+    },
+    {
+      "app" : "com.apple.finder",
+      "rect" : {
+        "y" : 0.36670000000000003,
+        "w" : 0.44750000000000001,
+        "x" : 0.5161,
+        "h" : 0.38140000000000002
+      },
+      "screen" : "Built-in Retina Display #1"
+    },
+    {
+      "app" : "com.1password.1password",
+      "rect" : {
+        "y" : 0.13569999999999999,
+        "w" : 0.49809999999999999,
+        "x" : 0.37990000000000002,
+        "h" : 0.62019999999999997
+      },
+      "screen" : "Built-in Retina Display #1"
+    },
+    {
+      "app" : "com.electron.realtimeboard",
+      "rect" : {
+        "y" : 0,
+        "w" : 1,
+        "x" : 0,
+        "h" : 1
+      },
+      "screen" : "Built-in Retina Display #1"
+    },
+    {
+      "app" : "notion.id",
+      "rect" : {
+        "y" : 0,
+        "w" : 1,
+        "x" : 0,
+        "h" : 1
+      },
+      "screen" : "Built-in Retina Display #1"
+    },
+    {
+      "app" : "com.todesktop.230313mzl4w4u92",
+      "rect" : {
+        "y" : 0,
+        "w" : 1,
+        "x" : 0,
+        "h" : 1
+      },
+      "screen" : "Built-in Retina Display #1"
+    },
+    {
+      "app" : "com.personal-os.ui.app",
+      "rect" : {
+        "y" : 0,
+        "w" : 1,
+        "x" : 0,
+        "h" : 1
+      },
+      "screen" : "Built-in Retina Display #1"
+    },
+    {
+      "app" : "md.obsidian",
+      "rect" : {
+        "y" : 0,
+        "w" : 1,
+        "x" : 0,
+        "h" : 1
+      },
+      "screen" : "Built-in Retina Display #1"
+    },
+    {
+      "app" : "com.electron.dockerdesktop",
+      "rect" : {
+        "y" : 0.082200000000000023,
+        "w" : 0.61619999999999997,
+        "x" : 0.15809999999999999,
+        "h" : 0.55740000000000001
+      },
+      "screen" : "Built-in Retina Display #1"
+    },
+    {
+      "app" : "com.anthropic.claudefordesktop",
+      "rect" : {
+        "y" : 0,
+        "w" : 1,
+        "x" : 0,
+        "h" : 1
+      },
+      "screen" : "Built-in Retina Display #1"
+    }
+  ],
+  "Built-in Retina Display #1 + Studio Display (1) #1 + Studio Display (2) #1" : [
+    {
+      "app" : "com.linear",
+      "rect" : {
+        "y" : 0,
+        "w" : 0.5,
+        "x" : 0,
+        "h" : 1
+      },
+      "screen" : "Studio Display (1) #1"
+    },
+    {
+      "app" : "com.googlecode.iterm2",
+      "rect" : {
+        "y" : 0,
+        "w" : 1,
+        "x" : 0,
+        "h" : 1
+      },
+      "screen" : "Built-in Retina Display #1"
+    },
+    {
+      "app" : "com.tinyspeck.slackmacgap",
+      "rect" : {
+        "y" : 0,
+        "w" : 0.5,
+        "x" : 0.49969999999999998,
+        "h" : 1
+      },
+      "screen" : "Studio Display (1) #1"
+    },
+    {
+      "app" : "com.google.Chrome",
+      "rect" : {
+        "y" : 0,
+        "w" : 0.5,
+        "x" : -0.00029999999999999997,
+        "h" : 1
+      },
+      "screen" : "Studio Display (2) #1"
+    },
+    {
+      "app" : "com.google.Chrome",
+      "rect" : {
+        "y" : 0,
+        "w" : 0.5,
+        "x" : 0.5,
+        "h" : 1
+      },
+      "screen" : "Studio Display (2) #1"
+    },
+    {
+      "app" : "com.google.Chrome",
+      "rect" : {
+        "y" : 0,
+        "w" : 0.5,
+        "x" : 0.5,
+        "h" : 1
+      },
+      "screen" : "Studio Display (2) #1"
+    },
+    {
+      "app" : "com.google.Chrome",
+      "rect" : {
+        "y" : 0,
+        "w" : 0.5,
+        "x" : 0.49969999999999998,
+        "h" : 1
+      },
+      "screen" : "Studio Display (2) #1"
+    },
+    {
+      "app" : "com.1password.1password",
+      "rect" : {
+        "y" : 0.13569999999999999,
+        "w" : 0.49809999999999999,
+        "x" : 0.37990000000000002,
+        "h" : 0.62019999999999997
+      },
+      "screen" : "Built-in Retina Display #1"
+    },
+    {
+      "app" : "com.apple.finder",
+      "rect" : {
+        "y" : 0.36670000000000003,
+        "w" : 0.44750000000000001,
+        "x" : 0.5161,
+        "h" : 0.38140000000000002
+      },
+      "screen" : "Built-in Retina Display #1"
+    },
+    {
+      "app" : "com.apple.dt.Devices",
+      "rect" : {
+        "y" : 0.35659999999999997,
+        "w" : 0.53359999999999996,
+        "x" : 0.44800000000000001,
+        "h" : 0.62019999999999997
+      },
+      "screen" : "Built-in Retina Display #1"
+    },
+    {
+      "app" : "notion.id",
+      "rect" : {
+        "y" : 0,
+        "w" : 1,
+        "x" : 0,
+        "h" : 1
+      },
+      "screen" : "Built-in Retina Display #1"
+    },
+    {
+      "app" : "com.figma.Desktop",
+      "rect" : {
+        "y" : 0,
+        "w" : 0.50190000000000001,
+        "x" : 0.0019,
+        "h" : 1
+      },
+      "screen" : "Studio Display (1) #1"
+    },
+    {
+      "app" : "com.openai.codex",
+      "rect" : {
+        "y" : 0,
+        "w" : 0.99809999999999999,
+        "x" : 0,
+        "h" : 0.99770000000000003
+      },
+      "screen" : "Built-in Retina Display #1"
+    },
+    {
+      "app" : "com.electron.dockerdesktop",
+      "rect" : {
+        "y" : 0.082199999999999995,
+        "w" : 0.61580000000000001,
+        "x" : 0.15809999999999999,
+        "h" : 0.55740000000000001
+      },
+      "screen" : "Built-in Retina Display #1"
+    }
+  ]
+}
